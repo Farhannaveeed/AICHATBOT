@@ -1,0 +1,535 @@
+{
+  "university": {
+    "name": "National University of Sciences and Technology (NUST)",
+    "location": "Sector H-12, Islamabad, Pakistan",
+    "website": "https://nust.edu.pk",
+    "admissions_portal": "https://ugadmissions.nust.edu.pk",
+    "phone_uan": "+92-51-90856880",
+    "phone_direct": "+92-51-90856885",
+    "email": "ugadmissions@nust.edu.pk",
+    "email_sat": "satadmissions@nust.edu.pk",
+    "established": 1991,
+    "type": "Public Research University",
+    "ranking": "Top 500 QS World University Rankings"
+  },
+  "admission_test": {
+    "name": "NET (NUST Entry Test)",
+    "format": {
+      "total_questions": "200 MCQs",
+      "duration": "3 hours",
+      "negative_marking": "NONE — there is NO negative marking in NET",
+      "mode": {
+        "islamabad": "Computer-Based (CBNET) at NUST Campus",
+        "quetta": "Computer-Based (CBNET)",
+        "karachi": "Paper-Based (PBNET)",
+        "gilgit": "Paper-Based (PBNET)"
+      }
+    },
+    "salients": [
+      "Candidates can appear in NET more than once; the best score is considered for admission",
+      "In any one series, only ONE attempt is allowed per discipline",
+      "NET is compiled from textbooks prescribed for HSSC courses",
+      "Conducted at four locations: Islamabad, Karachi, Quetta, and Gilgit",
+      "NO negative marking — unanswered and wrong answers carry zero penalty"
+    ],
+    "schedule_2026": {
+      "Series_1": {
+        "registration": "5 Oct – 25 Nov 2025",
+        "test_islamabad": "22 Nov – 10 Dec 2025",
+        "test_karachi": "Not held",
+        "test_quetta": "Not held"
+      },
+      "Series_2": {
+        "registration": "14 Dec 2025 – 1 Feb 2026",
+        "test_islamabad": "31 Jan – 15 Feb 2026",
+        "test_karachi": "14 – 15 Feb 2026",
+        "test_quetta": "25 – 26 Mar 2026"
+      },
+      "Series_3": {
+        "registration": "22 Feb – 30 Mar 2026 (EXTENDED to 05 Apr 2026)",
+        "test_islamabad": "4 Apr 2026 onwards",
+        "note": "Registration deadline extended to 05 Apr 2026"
+      },
+      "Series_4": {
+        "registration": "Apr – Jun 2026",
+        "test_islamabad": "Jun 2026",
+        "test_karachi": "Jul 2026"
+      }
+    },
+    "registration_fee": {
+      "pakistani_dual_national": "Rs. 5,000 per exam",
+      "foreign_national": "Rs. 10,000 per exam"
+    },
+    "types": {
+      "NET_Engineering": {
+        "full_name": "NET-Engineering",
+        "applicable_for": "All Engineering and Computing Programmes",
+        "eligible_backgrounds": [
+          "HSSC Pre-Engineering (Math, Physics, Chemistry)",
+          "ICS (Math, Physics, Computer Science)",
+          "Pre-Medical with Additional Math",
+          "Pre-Engineering with Additional Bio",
+          "Any HSSC with Mathematics as a major subject applying for Computing"
+        ],
+        "sections": {
+          "mathematics": "50%",
+          "physics": "30%",
+          "english": "20%"
+        },
+        "notes": [
+          "Pre-Medical candidates (without additional math) applying for Engineering must clear NUST's 8-week online Math course before admission",
+          "Also allows admission to BS Bioinformatics, BS Maths, BS Physics, BS Chemistry, BS Food Science & Technology without extra fee"
+        ]
+      },
+      "NET_Applied_Sciences": {
+        "full_name": "NET-Applied Sciences",
+        "applicable_for": "BS Biotechnology, BS Environmental Science, BS Agriculture, BS Food Science & Technology, BS Bioinformatics, BS Chemistry",
+        "eligible_backgrounds": ["HSSC Pre-Medical (with or without Additional Math)"],
+        "sections": {
+          "biology": "50%",
+          "chemistry": "30%",
+          "english": "20%"
+        }
+      },
+      "NET_Business_Social_Sciences": {
+        "full_name": "NET-Business Studies & Social Sciences",
+        "applicable_for": "BBA, BS Public Administration, BS Mass Communication, BS Economics, BS Psychology, BS Accounting & Finance, LLB, BS Tourism & Hospitality Management, BS Liberal Arts & Humanities",
+        "eligible_backgrounds": ["HSSC with any combination or equivalent"],
+        "sections": {
+          "quantitative_mathematics": "50%",
+          "english": "50%"
+        }
+      },
+      "NET_Architecture": {
+        "full_name": "NET-Architecture",
+        "applicable_for": "B Architecture, B Industrial Design ONLY",
+        "eligible_backgrounds": ["HSSC with Mathematics and Physics or equivalent"],
+        "sections": {
+          "design_aptitude": "50%",
+          "mathematics": "30%",
+          "english": "20%"
+        },
+        "note": "Design Aptitude guidelines: https://sada.nust.edu.pk/in-the-spotlight/design-aptitude-net-guidelines/"
+      },
+      "NET_Natural_Sciences": {
+        "full_name": "NET-Natural Sciences",
+        "applicable_for": "BS Mathematics, BS Physics, BS Chemistry ONLY — for candidates NOT from standard defined streams",
+        "eligible_backgrounds": ["HSSC or equivalent — only for candidates outside Pre-Engineering/Pre-Medical/ICS streams"],
+        "sections": {
+          "mathematics": "50%",
+          "english": "50%"
+        }
+      }
+    },
+    "act_sat": {
+      "note": "SAT/ACT can be used instead of NET for National and International seats",
+      "nust_act_code": "2915",
+      "nust_sat_code": "2790",
+      "validity": "ACT/SAT scores valid for 2 years",
+      "last_date_fall_2026": "25 Jul 2026",
+      "registration_starts": "04 May 2026",
+      "requirements": {
+        "engineering_computing": "ACT Composite ≥25 (pre-Apr 2025 exam); Science portion ≥25 (Apr 2025+ exams)",
+        "natural_sciences": "ACT STEM Score minimum 25",
+        "business_social_llb": "SAT minimum 550 per subject OR ACT Maths/English/Reading minimum 25 each"
+      },
+      "note_foreign": "Foreign nationals cannot apply for Aerospace and Avionics Engineering at CAE Risalpur"
+    },
+    "merit_formula": "NET: 75% | HSSC/A-Level: 15% | SSC/O-Level: 10%"
+  },
+  "merit_calculation": {
+    "formula": "Aggregate = (NET Score% × 0.75) + (HSSC/Inter% × 0.15) + (SSC/Matric% × 0.10)",
+    "weightages": {
+      "net": "75%",
+      "hssc_alevel": "15%",
+      "ssc_olevel": "10%"
+    },
+    "example": {
+      "net_percentage": 75,
+      "hssc_percentage": 90,
+      "ssc_percentage": 85,
+      "calculation": "(75 × 0.75) + (90 × 0.15) + (85 × 0.10) = 56.25 + 13.50 + 8.50 = 78.25 aggregate"
+    }
+  },
+  "schools": {
+    "SEECS": {
+      "full_name": "School of Electrical Engineering and Computer Science",
+      "campus": "H-12, Islamabad (Main Campus)",
+      "programs": [
+        "BE Electrical Engineering",
+        "BE Computer Engineering",
+        "BS Computer Science",
+        "BS Software Engineering",
+        "BS Artificial Intelligence",
+        "BE Avionics Engineering",
+        "BS Data Science"
+      ],
+      "net_type": "NET-Engineering",
+      "intake": "300+ students per year",
+      "min_net_score": 140,
+      "website": "https://seecs.nust.edu.pk"
+    },
+    "SMME": {
+      "full_name": "School of Mechanical and Manufacturing Engineering",
+      "campus": "H-12, Islamabad (Main Campus)",
+      "programs": [
+        "BE Mechanical Engineering",
+        "BE Manufacturing Engineering",
+        "BE Industrial Engineering",
+        "BE Mechatronics Engineering"
+      ],
+      "net_type": "NET-Engineering",
+      "min_net_score": 135
+    },
+    "SCME": {
+      "full_name": "School of Chemical and Materials Engineering",
+      "campus": "H-12, Islamabad (Main Campus)",
+      "programs": [
+        "BE Chemical Engineering",
+        "BE Materials Engineering",
+        "BS Chemistry"
+      ],
+      "net_type": "NET-Engineering",
+      "min_net_score": 130
+    },
+    "SCEE": {
+      "full_name": "School of Civil and Environmental Engineering",
+      "campus": "H-12, Islamabad (Main Campus)",
+      "programs": [
+        "BE Civil Engineering",
+        "BE Environmental Engineering",
+        "BE City and Regional Planning"
+      ],
+      "net_type": "NET-Engineering",
+      "min_net_score": 125
+    },
+    "SNS": {
+      "full_name": "School of Natural Sciences",
+      "campus": "H-12, Islamabad (Main Campus)",
+      "programs": [
+        "BS Mathematics",
+        "BS Physics",
+        "BS Chemistry",
+        "BS Biology",
+        "BS Earth Sciences"
+      ],
+      "net_type": "NET-Engineering (for Pre-Engineering) or NET-Natural Sciences (for others)",
+      "min_net_score": 120
+    },
+    "ASAB": {
+      "full_name": "Atta-ur-Rahman School of Applied Biosciences",
+      "campus": "H-12, Islamabad (Main Campus)",
+      "programs": [
+        "BS Biosciences",
+        "BS Bioinformatics",
+        "BS Biotechnology",
+        "BS Agriculture",
+        "BS Environmental Science",
+        "BS Food Science & Technology"
+      ],
+      "net_type": "NET-Applied Sciences (Pre-Medical) or NET-Engineering",
+      "min_net_score": 120
+    },
+    "SADA": {
+      "full_name": "School of Art, Design and Architecture",
+      "campus": "H-12, Islamabad (Main Campus)",
+      "programs": [
+        "B.Arch Architecture",
+        "B Industrial Design"
+      ],
+      "net_type": "NET-Architecture",
+      "special_requirements": "Design Aptitude test — see guidelines at sada.nust.edu.pk",
+      "min_net_score": 110
+    },
+    "NBS": {
+      "full_name": "NUST Business School",
+      "campus": "H-12, Islamabad (Main Campus)",
+      "programs": [
+        "BBA Business Administration",
+        "BS Accounting & Finance",
+        "BS Tourism & Hospitality Management"
+      ],
+      "net_type": "NET-Business Studies & Social Sciences",
+      "note": "BBA/Accounting & Finance pays additional Rs. 15,000/year Harvard Business School licensing fee",
+      "min_net_score": 120
+    },
+    "S3H": {
+      "full_name": "School of Social Sciences and Humanities",
+      "campus": "H-12, Islamabad (Main Campus)",
+      "programs": [
+        "BS Economics",
+        "BS Public Administration",
+        "BS Mass Communication",
+        "BS Psychology",
+        "BS Liberal Arts & Humanities",
+        "LLB (Law)"
+      ],
+      "net_type": "NET-Business Studies & Social Sciences",
+      "min_net_score": 115
+    },
+    "NSHS": {
+      "full_name": "NUST School of Health Sciences",
+      "campus": "H-12, Islamabad (Main Campus)",
+      "programs": [
+        "BS Rehabilitation Sciences",
+        "BS Health Informatics"
+      ],
+      "min_net_score": 120
+    },
+    "NCBA_E": {
+      "full_name": "NUST College of Biomedical Engineering",
+      "campus": "H-12, Islamabad (Main Campus)",
+      "programs": [
+        "BE Biomedical Engineering"
+      ],
+      "net_type": "NET-Engineering",
+      "min_net_score": 130
+    },
+    "MCS": {
+      "full_name": "Military College of Signals",
+      "campus": "Rawalpindi",
+      "programs": [
+        "BE Telecommunication Engineering",
+        "BE Electronic Engineering",
+        "BS Information Technology"
+      ],
+      "note": "Primarily for armed forces / defence background candidates",
+      "min_net_score": 130
+    },
+    "CEME": {
+      "full_name": "College of Electrical and Mechanical Engineering",
+      "campus": "Rawalpindi",
+      "programs": [
+        "BE Electrical Engineering",
+        "BE Mechanical Engineering",
+        "BE Mechatronics Engineering"
+      ],
+      "note": "Primarily for armed forces candidates",
+      "min_net_score": 130
+    },
+    "CAE": {
+      "full_name": "College of Aeronautical Engineering",
+      "campus": "Risalpur, KPK",
+      "programs": [
+        "BE Aeronautical Engineering",
+        "BE Aviation Technology"
+      ],
+      "note": "Primarily for armed forces candidates. Foreign nationals cannot apply here.",
+      "min_net_score": 135
+    },
+    "PNEC": {
+      "full_name": "Pakistan Navy Engineering College",
+      "campus": "Karachi",
+      "programs": [
+        "BE Electrical Engineering",
+        "BE Mechanical Engineering",
+        "BS Computer Science"
+      ],
+      "note": "Primarily for Pakistan Navy candidates",
+      "min_net_score": 130
+    }
+  },
+  "eligibility": {
+    "ssc_matric": {
+      "minimum_marks": "60% aggregate marks overall",
+      "required_subjects": "Science subjects (Physics, Chemistry, Mathematics for Engineering; Biology/Chemistry for Medical)"
+    },
+    "hssc_intermediate": {
+      "minimum_marks": "60% aggregate marks overall",
+      "pre_engineering": "Required for Engineering and Computing programs (Math, Physics, Chemistry)",
+      "pre_medical": "Required for Applied Biosciences and Biomedical programs (Biology, Physics, Chemistry)",
+      "ics": "ICS (Math, Physics, Computer Science) is eligible for Engineering/Computing NET",
+      "a_levels": "IBCC equivalence certificate required",
+      "appearing_students": "Candidates with FA/FSc Part-I marks (appeared candidates) can apply for 2026 cycle",
+      "pre_medical_engineering_note": "Pre-Medical candidates applying for Engineering must complete NUST's 8-week online Math course prior to admission"
+    },
+    "age_limit": "No specific age limit",
+    "foreign_students": {
+      "sat_score": "SAT/ACT scores accepted (National and International seats)",
+      "min_sat_per_subject": "550 per subject",
+      "min_act": "25 composite (or per subject for Business/Social Sciences)",
+      "contact": "satadmissions@nust.edu.pk",
+      "restriction": "Foreign nationals cannot apply for Aerospace and Avionics Engineering at CAE Risalpur"
+    }
+  },
+  "fees": {
+    "note": "Fee structure for 2025/2026 academic year. Verify latest at nust.edu.pk",
+    "engineering_computing_sciences": {
+      "per_semester": "Rs. 197,050",
+      "miscellaneous": "Rs. 5,000 per semester",
+      "programs": "Engineering, Computing, Natural Sciences, Applied Sciences"
+    },
+    "architecture_business_social": {
+      "per_semester": "Rs. 275,400",
+      "miscellaneous": "Rs. 5,000 per semester",
+      "programs": "Architecture, Industrial Design, Business Studies, Social Sciences",
+      "extra_bba": "BBA/Accounting & Finance: additional Rs. 15,000/year (Harvard Business School licensing)"
+    },
+    "one_time_charges": {
+      "admission_fee": "Rs. 35,000 (one-time, non-refundable)",
+      "security_deposit": "Rs. 10,000 (one-time, fully refundable at graduation)"
+    },
+    "hostel": {
+      "per_semester": "Rs. 25,000 – Rs. 50,000 (varies by room type)",
+      "note": "Availability not guaranteed. Separate hostels for boys and girls. Apply early."
+    },
+    "scholarships": {
+      "merit_based": "Automatic consideration for top NET performers",
+      "need_based": "NUST Need-Based Financial Assistance — tuition waivers and interest-free loans for deserving students",
+      "hec_scholarships": "Various HEC-funded scholarships available",
+      "cm_honhaar": "Chief Minister's Honhaar Undergraduate Scholarship Program (Punjab students)",
+      "peef": "Punjab Educational Endowment Fund (PEEF) scholarships",
+      "balochistan_fata": "Specific portals available for Balochistan/FATA/GB students",
+      "max_waiver": "Up to 100% fee waiver possible in exceptional cases"
+    }
+  },
+  "campuses": {
+    "main": {
+      "name": "NUST Main Campus",
+      "location": "H-12, Islamabad",
+      "schools": ["SEECS", "SMME", "SCME", "SCEE", "SNS", "ASAB", "SADA", "NBS", "S3H", "NSHS", "NCBA_E"]
+    },
+    "rawalpindi": {
+      "name": "Rawalpindi Campus",
+      "location": "Rawalpindi",
+      "schools": ["MCS (Military College of Signals)", "CEME (College of Electrical & Mechanical Engineering)", "AMC (Army Medical College)"]
+    },
+    "risalpur": {
+      "name": "CAE Risalpur",
+      "location": "Risalpur, Nowshera, KPK",
+      "schools": ["CAE (College of Aeronautical Engineering)", "MCE (Military College of Engineering)"]
+    },
+    "karachi": {
+      "name": "Karachi Campus (PNEC)",
+      "location": "Karachi",
+      "schools": ["PNEC (Pakistan Navy Engineering College)"]
+    },
+    "quetta": {
+      "name": "NBC Quetta",
+      "location": "Quetta, Balochistan",
+      "note": "NET Series-2 test conducted here"
+    }
+  },
+  "preparation_tips": {
+    "mathematics": [
+      "Mathematics is 50% of NET-Engineering and NET-Natural Sciences — prioritize it",
+      "Focus on Algebra, Calculus, Trigonometry, Matrices, Sequences and Series",
+      "Practice integration and differentiation problems",
+      "Work from F.Sc textbooks of all Pakistan Boards",
+      "Attempt as many past NET papers as possible"
+    ],
+    "physics": [
+      "Physics is 30% of NET-Engineering",
+      "Focus on Mechanics, Waves, Optics, Thermodynamics",
+      "Electricity and Magnetism carries high weightage",
+      "Modern Physics and Nuclear Physics are important",
+      "Practice conceptual and numerical problems",
+      "Study from F.Sc Physics textbooks"
+    ],
+    "biology": [
+      "Biology is 50% of NET-Applied Sciences",
+      "Focus on Cell Biology, Genetics, Ecology",
+      "Study all F.Sc Biology chapters thoroughly",
+      "Human Physiology and Reproduction are common topics"
+    ],
+    "chemistry": [
+      "Chemistry is 30% of NET-Applied Sciences",
+      "Organic Chemistry reactions and mechanisms are key",
+      "Electrochemistry, Chemical Equilibrium are important",
+      "Study from F.Sc Chemistry textbooks"
+    ],
+    "english": [
+      "English is 20% of most NET types, 50% for Business/Social Sciences",
+      "Build vocabulary through word roots and practice",
+      "Grammar rules: tenses, prepositions, articles",
+      "Reading comprehension and fill-in-the-blanks practice",
+      "Sentence correction and error detection"
+    ],
+    "design_aptitude": [
+      "Design Aptitude is 50% of NET-Architecture",
+      "Review SADA's official guidelines at sada.nust.edu.pk",
+      "Practice spatial reasoning and visual aptitude",
+      "Freehand sketching and 2D/3D visualization",
+      "Pattern recognition and creative thinking"
+    ],
+    "general_tips": [
+      "NO negative marking — attempt all 200 questions",
+      "3 hours total — manage your time (roughly 54 seconds per question)",
+      "Attempt previous NET papers — they are the best preparation resource",
+      "NET is based on F.Sc/HSSC textbooks of all Pakistan boards",
+      "You can appear in multiple series — NUST takes your best score",
+      "Register early to get your preferred test center and date",
+      "NUST does NOT provide preparatory material — beware of fake claims"
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Is there negative marking in NET?",
+      "a": "NO. There is absolutely NO negative marking in the NUST Entry Test. Unanswered and wrong answers both carry zero penalty. Attempt all 200 questions!"
+    },
+    {
+      "q": "What is the NET format?",
+      "a": "NET consists of 200 MCQs to be completed in 3 hours. The subject breakdown depends on which NET type you appear in (Engineering, Applied Sciences, Business, Architecture, or Natural Sciences)."
+    },
+    {
+      "q": "How many times can I appear in NET?",
+      "a": "You can appear in multiple series. NUST considers your BEST score from all attempts. In any single series, only one attempt per discipline is allowed."
+    },
+    {
+      "q": "Which NET should I take for CS or Software Engineering?",
+      "a": "NET-Engineering (Math 50%, Physics 30%, English 20%). SEECS programs including CS, AI, Data Science, Software Engineering all use NET-Engineering."
+    },
+    {
+      "q": "Which NET for Architecture?",
+      "a": "NET-Architecture: Design Aptitude 50%, Mathematics 30%, English 20%. This is ONLY for B.Arch and B Industrial Design. Check the SADA Design Aptitude guidelines on sada.nust.edu.pk."
+    },
+    {
+      "q": "Can I apply to multiple programs?",
+      "a": "Yes, you list multiple program preferences in order during the application. NUST allocates seats based on merit and availability."
+    },
+    {
+      "q": "I'm Pre-Medical — can I apply for Engineering?",
+      "a": "Yes! Pre-Medical candidates can appear in NET-Engineering. However, you must complete NUST's mandatory 8-week online Mathematics course before admission. Register at: connected.nust.edu.pk"
+    },
+    {
+      "q": "Are A-levels and O-levels accepted?",
+      "a": "Yes. A-Level students need an IBCC equivalence certificate. O-Levels substitute for Matric/SSC. Minimum 60% equivalent marks required."
+    },
+    {
+      "q": "What is the NET registration fee?",
+      "a": "Rs. 5,000 per exam for Pakistani and Dual National students. Rs. 10,000 per exam for Foreign Nationals."
+    },
+    {
+      "q": "What are the fees at NUST?",
+      "a": "For Engineering/Computing/Natural/Applied Sciences: Rs. 197,050 per semester + Rs. 5,000 miscellaneous. For Architecture/Business/Social Sciences: Rs. 275,400 per semester. One-time admission fee: Rs. 35,000. Refundable security deposit: Rs. 10,000."
+    },
+    {
+      "q": "Does NUST offer scholarships?",
+      "a": "Yes! Merit-based scholarships (automatic for top scorers), Need-based financial aid (waivers + interest-free loans), HEC scholarships, CM Honhaar Scholarship (Punjab), PEEF, and regional scholarships for FATA/Balochistan students. Up to 100% fee waiver is possible."
+    },
+    {
+      "q": "What documents are required for admission?",
+      "a": "SSC/Matric certificate and marks sheet, HSSC/Intermediate certificate and marks sheet, CNIC/B-Form (yours and father's), recent passport-size photos (blue background), NET Admit Card, Fee Deposit Slips, and IBCC Equivalence certificate for A/O Level students."
+    },
+    {
+      "q": "What is the merit/aggregate formula?",
+      "a": "Aggregate = (NET Score% × 0.75) + (HSSC/A-Level% × 0.15) + (SSC/O-Level% × 0.10). Example: NET 75%, HSSC 90%, SSC 85% = (75×0.75)+(90×0.15)+(85×0.10) = 56.25+13.5+8.5 = 78.25"
+    },
+    {
+      "q": "Is there a quota system?",
+      "a": "Yes. NUST has reserved seats for Armed Forces candidates (via MCS, CEME, CAE), AJK/FATA/GB regions, Overseas Pakistanis, and special talent quotas."
+    },
+    {
+      "q": "Is hostel accommodation available?",
+      "a": "Yes, NUST has separate hostels for boys and girls on the main campus. Fee: Rs. 25,000–50,000 per semester depending on room type. Seats are limited — apply early."
+    },
+    {
+      "q": "When is NET Series-3 2026?",
+      "a": "Registration for Series-3 was extended to 05 April 2026. Test begins from 04 April 2026 onwards at Islamabad. Series-4 runs April–June 2026 (test in June–July 2026)."
+    },
+    {
+      "q": "Can I use SAT or ACT instead of NET?",
+      "a": "Yes, for National and International seats! Engineering/Computing: ACT Composite ≥25. Business/Social Sciences/LLB: SAT ≥550 per subject or ACT ≥25 each in Maths, English, Reading. Last date for Fall 2026: 25 Jul 2026. NUST's ACT code is 2915, SAT code is 2790."
+    }
+  ]
+}
